@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Juniper & Bean Cafe - coffee, brunch and freshly baked treats.">
+  <title>Visit | Juniper & Bean</title>
+  <link rel="stylesheet" href="juniper_bean_styles.css">
+</head>
+<body>
+  <!-- Top announcement bar -->
+  <div class="topbar">FRESHLY BREWED • LOCALLY LOVED • EVERY DAY</div>
+
+  <!-- Header with navigation and mobile hamburger button -->
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="logo" href="index.html">juniper <span>&amp;</span> bean.</a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu"
+              aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="story.html">Our Story</a>
+        <a href="visit.html">Visit</a>
+        <a class="btn btn-sm nav-cta" href="visit.html#booking">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page banner -->
+    <section class="page-banner">
+      <div class="wrap">
+        <div class="eyebrow">Your table is waiting</div>
+        <h1>Come say <em>hello.</em></h1>
+        <p>Find us on Garden Lane, or send a message — we are always happy to hear from you.</p>
+      </div>
+    </section>
+
+    <section id="booking">
+      <div class="wrap">
+        <!-- Contact information -->
+        <div class="visit-grid">
+          <div class="info-card">
+            <h3>Address</h3>
+            <p>12 Garden Lane,<br>Pune, Maharashtra</p>
+          </div>
+          <div class="info-card">
+            <h3>Hours</h3>
+            <p>Monday – Sunday<br>8:00 AM – 9:00 PM</p>
+          </div>
+          <div class="info-card">
+            <h3>Email</h3>
+            <p><a href="mailto:hello@juniperbean.example">hello@juniperbean.example</a></p>
+          </div>
+          <div class="info-card">
+            <h3>Phone</h3>
+            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+          </div>
+        </div>
+
+        <!-- Booking form and contact form -->
+        <div class="forms">
+          <!-- Book a table -->
+          <form class="form-card" id="booking-form" novalidate>
+            <h2>Book a table</h2>
+
+            <label for="booking-name">Your name</label>
+            <input id="booking-name" name="name" type="text" placeholder="e.g. Asha Rao" required>
+
+            <div class="form-row">
+              <div>
+                <label for="booking-date">Date</label>
+                <input id="booking-date" name="date" type="date" required>
+              </div>
+              <div>
+                <label for="booking-time">Time</label>
+                <input id="booking-time" name="time" type="time" value="18:00">
+              </div>
+            </div>
+
+            <label for="booking-guests">Guests</label>
+            <select id="booking-guests" name="guests">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3" selected>3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+
+            <button class="btn btn-block" type="submit">Book a Table</button>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- Send a message -->
+          <form class="form-card" id="contact-form" novalidate>
+            <h2>Send us a message</h2>
+
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" required>
+
+            <label for="contact-email">Your email</label>
+            <input id="contact-email" name="email" type="email" required>
+
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+            <button class="btn btn-block" type="submit">Send Message</button>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="story.html">Our Story</a>
+      <a href="visit.html">Visit</a>
+    </div>
+    <p>JUNIPER &amp; BEAN · COFFEE, COMPANY &amp; COMFORT · © <span data-current-year>2026</span></p>
+  </footer>
+
+  <!-- Toast message (filled in by JavaScript) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="juniper_bean_script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Juniper & Bean Cafe - coffee, brunch and freshly baked treats.">
+  <title>Home | Juniper & Bean</title>
+  <link rel="stylesheet" href="juniper_bean_styles.css">
+</head>
+<body>
+  <!-- Top announcement bar -->
+  <div class="topbar">FRESHLY BREWED • LOCALLY LOVED • EVERY DAY</div>
+
+  <!-- Header with navigation and mobile hamburger button -->
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="logo" href="index.html">juniper <span>&amp;</span> bean.</a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu"
+              aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="story.html">Our Story</a>
+        <a href="visit.html">Visit</a>
+        <a class="btn btn-sm nav-cta" href="visit.html#booking">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero section with coffee photo background -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Your neighbourhood coffee corner</div>
+        <h1>Good days start with <em>good coffee.</em></h1>
+        <p>A little pause in your busy day. Come in for carefully brewed coffee, warm pastries and conversations that linger.</p>
+        <div class="btn-row">
+          <a class="btn" href="menu.html">Explore Menu</a>
+          <a class="btn btn-light" href="visit.html#booking">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Thin strip pointing to the special offers -->
+    <div class="offer-strip">
+      <div class="wrap">
+        <p><strong>Early Bird Combo</strong> — any coffee + a butter croissant before 10 AM, only ₹260.</p>
+        <a class="btn btn-sm" href="#offers">View Special Offers</a>
+      </div>
+    </div>
+
+    <!-- 3. Why Juniper & Bean -->
+    <section>
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">Why Juniper &amp; Bean</div>
+          <h2>Small café, <em>big care.</em></h2>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <span class="num">01</span>
+            <h3>Freshly roasted</h3>
+            <p>Single-origin Indian beans, roasted in small batches every week so every cup tastes bright and fresh.</p>
+          </article>
+          <article class="card">
+            <span class="num">02</span>
+            <h3>Baked each morning</h3>
+            <p>Croissants, cakes and cookies are made in-house before the doors open — never the day before.</p>
+          </article>
+          <article class="card">
+            <span class="num">03</span>
+            <h3>Room to linger</h3>
+            <p>Cosy corners, soft light and friendly faces — a place for early birds, book lovers and long catch-ups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Special offers -->
+    <section id="offers">
+      <div class="wrap">
+        <div class="section-head center">
+          <div class="eyebrow">Special offers</div>
+          <h2>Little treats, <em>better days.</em></h2>
+        </div>
+
+        <div class="offers">
+          <article class="offer">
+            <span class="tag">Morning</span>
+            <h3>Early Bird Combo</h3>
+            <p>Any coffee + a butter croissant, every day before 10 AM.</p>
+            <span class="price">₹260</span>
+          </article>
+          <article class="offer">
+            <span class="tag">Weekday</span>
+            <h3>Study &amp; Work Hours</h3>
+            <p>Free refill on filter coffee with any snack, Monday to Thursday, 3–6 PM.</p>
+            <span class="price">₹120</span>
+          </article>
+          <article class="offer">
+            <span class="tag">Weekend</span>
+            <h3>Brunch for Two</h3>
+            <p>Two Big Breakfasts and two cold brews — a slow Saturday done right.</p>
+            <span class="price">₹1,200</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Short story with photo -->
+    <section>
+      <div class="wrap">
+        <div class="split">
+          <img src="images/cafe-interior.jpg" alt="Inside the Juniper &amp; Bean café">
+          <div>
+            <div class="eyebrow">Our story</div>
+            <h2>A slower kind of place.</h2>
+            <p>Juniper &amp; Bean is a cosy corner for early birds, book lovers, friendly catch-ups and anyone who believes a good cup of coffee can make an ordinary day feel special.</p>
+            <div class="btn-row">
+              <a class="btn btn-outline" href="story.html">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Closing call to action -->
+    <section class="cta-band">
+      <div class="wrap">
+        <div class="eyebrow">Come say hello</div>
+        <h2>Your table is waiting.</h2>
+        <p>Walk in any day from 8 AM to 9 PM, or book a table and we will keep one ready.</p>
+        <div class="btn-row center">
+          <a class="btn" href="visit.html#booking">Book a Table</a>
+          <a class="btn btn-light" href="visit.html">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="story.html">Our Story</a>
+      <a href="visit.html">Visit</a>
+    </div>
+    <p>JUNIPER &amp; BEAN · COFFEE, COMPANY &amp; COMFORT · © <span data-current-year>2026</span></p>
+  </footer>
+
+  <!-- Toast message (filled in by JavaScript) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="juniper_bean_script.js" defer></script>
+</body>
+</html>
